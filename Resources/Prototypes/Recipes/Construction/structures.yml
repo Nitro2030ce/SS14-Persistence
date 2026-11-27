@@ -591,11 +591,13 @@
   id: Firelock
   graph: Firelock
   targetNode: Firelock
+  placementMode: SnapgridCenter # Persistence14 - Fixes firelocks to snap to the center of a tile again
 
 - type: construction
   parent: Firelock
   id: FirelockGlass
   targetNode: FirelockGlass
+  placementMode: SnapgridCenter # Persistence14 - Fixes firelocks to snap to the center of a tile again
 
 - type: construction
   parent: Firelock
@@ -603,6 +605,7 @@
   name: construction-recipe-firelock-edge
   targetNode: FirelockEdge
   canRotate: true
+  placementMode: SnapgridCenter # Persistence14 - Fixes firelocks to snap to the center of a tile again
 # endregion Firelocks
 
 # region Shutters
